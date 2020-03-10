@@ -45,7 +45,7 @@ The `push` command requires to lines of code. The first line is the command itse
 | 1 | 0 | 0 |
 
 ## Pop (&nbsp;..&nbsp;.&nbsp;.&nbsp;)
-The `pop` command clears the data in the cell the pointer is pointing at..
+The `pop` command clears the data in the cell the pointer is pointing at.
 | `0` | 1 | 2 |
 | --- | --- | --- |
 | 5 | 0 | 0 |
@@ -73,3 +73,25 @@ The `bak` command moves the pointer to the left once.
 | `0` | 1 | 2 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
+
+## Asc -> Chr (&nbsp;.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)
+This command turns the data in the cell the pointer is pointing at into characters.
+[ASCII Table](http://www.asciitable.com/)
+| `0` | 1 | 2 |
+| --- | --- | --- |
+| 65 | 0 | 0 |
+     .      ;asc->chr
+| `0` | 1 | 2 |
+| --- | --- | --- |
+| A | 0 | 0 |
+
+## Asc -> Dec (&nbsp;&nbsp;.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)
+This command turns the data in the cell the pointer is pointing at into decimals (integers).
+[ASCII Table](http://www.asciitable.com/)
+| `0` | 1 | 2 |
+| --- | --- | --- |
+| 49 | 0 | 0 |
+     .      ;asc->dec
+| `0` | 1 | 2 |
+| --- | --- | --- |
+| 1| 0 | 0 |
