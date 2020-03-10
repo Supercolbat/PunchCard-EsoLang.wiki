@@ -16,7 +16,7 @@
     .  . . .   ;push
          ...   ;7
     ..         ;move 1 cell left
-    .. .. ..   ;merge all cells to pointer
+    .  ..  .   ;merge all cells to pointer
           ..   ;move 1 cell right
     .  . . .   ;push
          . .   ;6
@@ -24,14 +24,14 @@
     .  . . .   ;push
          ..    ;6
     ..         ;move 1 cell left
-    .. .. ..   ;merge all cells to pointer
+    .  ..  .   ;merge all cells to pointer
           ..   ;move 1 cell right
     .  . . .   ;push
          ..    ;6
     .  . . .   ;push
          . .   ;5
     ..         ;move 1 cell left
-    .. .. ..   ;merge all cells to pointer
+    .  ..  .   ;merge all cells to pointer
      .         ;ascii to char
     .          ;output A
     ..         ;move 1 cell left
