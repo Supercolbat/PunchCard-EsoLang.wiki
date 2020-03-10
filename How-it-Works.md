@@ -3,6 +3,8 @@
   * [Pop (&nbsp;..&nbsp;.&nbsp;.&nbsp;)](#pop-----)
   * [Fwd (&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;..)](#fwd-------)
   * [Bak (..&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)](#bak-------)
+  * [Asc->Chr (&nbsp;.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)](#asc---chr-)
+  * [Asc->Dec (&nbsp;&nbsp;.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)](#asc---dec-)
 # How it Works
 
 PunchCard reads `.pc` files. The data inside it must be 8 characters wide. PunchCard will ignore any characters other than spaces and periods. If a line is larger than 8 characters, the rest of the line will be ignored, leaving only the first 8 characters. To those experienced with stacks, this one is different. Instead of only being able to store numbers, it can also store characters and strings.
