@@ -4,7 +4,6 @@
 ### Add 1 and 2
     .  . . .   ;push
            .   ;1
-          ..   ;move 1 cell right
     . .        ;add
           .    ;2
     .          ;output
