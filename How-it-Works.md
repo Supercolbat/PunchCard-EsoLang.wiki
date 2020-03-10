@@ -1,3 +1,6 @@
+- [How it Works](#how-it-works)
+  * [Push (.  . . .)](#push-------)
+  * [Pop ( .. . . )](#pop-------)
 # How it Works
 
 PunchCard reads `.pc` files. The data inside it must be 8 characters wide. PunchCard will ignore any characters other than spaces and periods. If a line is larger than 8 characters, the rest of the line will be ignored, leaving only the first 8 characters. To those experienced with stacks, this one is different. Instead of only being able to store numbers, it can also store characters and strings.
