@@ -20,6 +20,7 @@ PunchCard reads `.pc` files. The data inside it must be 8 characters wide. Punch
 |<pre>`.  .. ..`</pre>| merge all cells after pointer to pointer (inclusive)|
 |<pre>`.. ..  .`</pre>| merge all cells before pointer to pointer (inclusive)|
 |<pre>`.. .. ..`</pre>| merge all cells to pointer|
+|<pre>`.    . .`</pre>| for loop |
 
 This language relies on a stack. The top row is the cell number and the bottom row is the value. There is another part to this, which is called the pointer. The pointer tells the code which cell it will affect.
 
