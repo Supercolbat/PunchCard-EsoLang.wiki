@@ -11,3 +11,4 @@ Thank my brain for thinking of random ideas.
 ## Links
 * [How it works](https://github.com/Supercolbat/PunchCard-EsoLang/wiki/How-it-Works)
 * [Examples](https://github.com/Supercolbat/PunchCard-EsoLang/wiki/Examples)
+* [Future Features](https://github.com/Supercolbat/PunchCard-EsoLang/wiki/Future-Features)
