@@ -5,7 +5,7 @@ I'm currently busy and cannot work on this 😿
 
 **Bold** text means that it's currently being worked on.
 
-* Better syntax system
+* Better syntax checking system
   * Java error protector
 * Better parsing system
 * **Improved speed (might work)**
