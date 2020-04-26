@@ -8,7 +8,7 @@ I'm currently busy and cannot work on this 😿
 * Better syntax system
   * Java error protector
 * Better parsing system
-* **Improved speed** (might work)
+* **Improved speed (might work)**
 * Nested For Loops
 * An IDE
 * **Comments in the code for anyone who is willing to make a pull request**
