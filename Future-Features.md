@@ -6,7 +6,7 @@ I'm currently busy and cannot work on this 😿
 **Bold** text means that it's currently being worked on.
 
 * Better syntax checking system
-  * Java error protector
+  * Java error catcher
 * Better parsing system
 * **Improved speed (might work)**
 * Nested For Loops
